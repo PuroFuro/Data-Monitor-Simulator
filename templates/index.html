@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Security Monitor</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif; margin: 2rem; }
+      .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+      .card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+      .title { font-size: 0.9rem; color: #6b7280; text-transform: uppercase; letter-spacing: .05em; }
+      .value { font-size: 2rem; font-weight: 700; }
+      table { width: 100%; border-collapse: collapse; }
+      th, td { padding: .6rem .5rem; border-bottom: 1px solid #e5e7eb; text-align: left; }
+      .level-INFO { color: #2563eb; }
+      .level-WARNING { color: #d97706; }
+      .level-ALERT { color: #dc2626; font-weight: 700; }
+      .muted { color: #6b7280; }
+      .corner-gif { position: fixed; top: 16px; right: 16px; max-width: 160px; max-height: 160px; z-index: 10; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+    </style>
+  </head>
+  <body>
+    <h1>File Integrity & Suspicious Activity Monitor</h1>
+
+    {% if has_gif %}
+      <img class="corner-gif" src="/gif" alt="status gif" />
+    {% endif %}
+
+    <div class="cards">
+      <div class="card">
+        <div class="title">Jumlah file aman</div>
+        <div class="value" id="safeCount">{{ safe }}</div>
+      </div>
+      <div class="card">
+        <div class="title">Jumlah file rusak</div>
+        <div class="value" id="corruptedCount">{{ corrupted }}</div>
+      </div>
+      <div class="card">
+        <div class="title">Jumlah file asing</div>
+        <div class="value" id="unknownCount">{{ unknown }}</div>
+      </div>
+      <div class="card">
+        <div class="title">Waktu terakhir anomali</div>
+        <div class="value" id="lastAnomaly" style="font-size:1.2rem;">{{ last_anomaly }}</div>
+      </div>
+    </div>
+
+    <h2>Log Terbaru</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 180px;">Waktu</th>
+          <th style="width: 110px;">Level</th>
+          <th>Pesan</th>
+        </tr>
+      </thead>
+      <tbody id="recentBody">
+        {% if recent|length == 0 %}
+          <tr><td colspan="3" class="muted">Belum ada log.</td></tr>
+        {% else %}
+          {% for entry in recent|reverse %}
+          <tr>
+            <td class="muted">{{ entry.time }}</td>
+            <td class="level-{{ entry.level }}">{{ entry.level }}</td>
+            <td>{{ entry.msg }}</td>
+          </tr>
+          {% endfor %}
+        {% endif %}
+      </tbody>
+    </table>
+
+    <script>
+      async function refreshSummary() {
+        try {
+          const res = await fetch('/api/summary', { cache: 'no-store' });
+          if (!res.ok) return;
+          const data = await res.json();
+          // Update cards
+          const safeEl = document.getElementById('safeCount');
+          const corruptedEl = document.getElementById('corruptedCount');
+          const unknownEl = document.getElementById('unknownCount');
+          const lastAnomalyEl = document.getElementById('lastAnomaly');
+          if (safeEl) safeEl.textContent = data.safe;
+          if (corruptedEl) corruptedEl.textContent = data.corrupted;
+          if (unknownEl) unknownEl.textContent = data.unknown ?? 0;
+          if (lastAnomalyEl) lastAnomalyEl.textContent = data.last_anomaly;
+          // Update recent table
+          const tbody = document.getElementById('recentBody');
+          if (tbody && Array.isArray(data.recent)) {
+            const rows = data.recent.slice().reverse().map(e => {
+              const levelClass = `level-${e.level}`;
+              return `<tr>
+                <td class="muted">${e.time}</td>
+                <td class="${levelClass}">${e.level}</td>
+                <td>${e.msg}</td>
+              </tr>`;
+            }).join('');
+            tbody.innerHTML = rows || '<tr><td colspan="3" class="muted">Belum ada log.</td></tr>';
+          }
+        } catch (e) {
+          // Silently ignore transient errors
+        }
+      }
+      // First refresh shortly after load, then every 5 seconds
+      window.addEventListener('load', () => {
+        setTimeout(refreshSummary, 500);
+        setInterval(refreshSummary, 5000);
+      });
+    </script>
+  </body>
+</html>

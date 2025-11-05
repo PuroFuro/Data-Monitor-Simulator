@@ -1,0 +1,163 @@
+[2025-11-05 18:53:03] INFO: Baseline initialized with 2 file(s).
+[2025-11-05 18:53:12] INFO: File "config.json" verified OK.
+[2025-11-05 18:53:12] INFO: File "data.txt" verified OK.
+[2025-11-05 18:53:12] INFO: Scan finished. OK=2, CHANGED=0, ALERTS=0.
+[2025-11-05 18:53:34] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 18:53:34] INFO: File "config.json" verified OK.
+[2025-11-05 18:53:34] WARNING: File "data.txt" integrity failed!
+[2025-11-05 18:53:34] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 18:55:57] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 18:55:57] INFO: File "config.json" verified OK.
+[2025-11-05 18:55:57] WARNING: File "data.txt" integrity failed!
+[2025-11-05 18:55:57] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 18:57:03] INFO: Starting watch on D:\College\homework\Semester5\KWA\Logging\secure_files every 5.0 seconds...
+[2025-11-05 18:57:03] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 18:57:03] INFO: File "config.json" verified OK.
+[2025-11-05 18:57:03] WARNING: File "data.txt" integrity failed!
+[2025-11-05 18:57:03] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 18:57:08] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 18:57:08] INFO: File "config.json" verified OK.
+[2025-11-05 18:57:08] WARNING: File "data.txt" integrity failed!
+[2025-11-05 18:57:08] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 18:57:13] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 18:57:13] INFO: File "config.json" verified OK.
+[2025-11-05 18:57:13] WARNING: File "data.txt" integrity failed!
+[2025-11-05 18:57:13] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 18:57:18] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 18:57:18] INFO: File "config.json" verified OK.
+[2025-11-05 18:57:18] WARNING: File "data.txt" integrity failed!
+[2025-11-05 18:57:18] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 18:57:23] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 18:57:23] INFO: File "config.json" verified OK.
+[2025-11-05 18:57:23] WARNING: File "data.txt" integrity failed!
+[2025-11-05 18:57:23] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 18:57:26] INFO: Watch stopped by user.
+[2025-11-05 19:05:20] INFO: Starting watch on D:\College\homework\Semester5\KWA\Logging\secure_files every 5.0 seconds...
+[2025-11-05 19:05:20] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:05:20] INFO: File "config.json" verified OK.
+[2025-11-05 19:05:20] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:05:20] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:05:25] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:05:25] INFO: File "config.json" verified OK.
+[2025-11-05 19:05:25] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:05:25] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:05:30] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:05:30] INFO: File "config.json" verified OK.
+[2025-11-05 19:05:30] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:05:30] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:05:35] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:05:35] INFO: File "config.json" verified OK.
+[2025-11-05 19:05:35] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:05:35] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:05:40] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:05:40] INFO: File "config.json" verified OK.
+[2025-11-05 19:05:40] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:05:40] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:05:45] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:05:45] INFO: File "config.json" verified OK.
+[2025-11-05 19:05:45] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:05:45] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:05:50] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:05:50] INFO: File "config.json" verified OK.
+[2025-11-05 19:05:50] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:05:50] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:05:55] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:05:55] INFO: File "config.json" verified OK.
+[2025-11-05 19:05:55] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:05:55] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:06:00] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:06:00] INFO: File "config.json" verified OK.
+[2025-11-05 19:06:00] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:06:00] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:06:04] INFO: Watch stopped by user.
+[2025-11-05 19:14:19] INFO: Starting watch on D:\College\homework\Semester5\KWA\Logging\secure_files every 5.0 seconds...
+[2025-11-05 19:14:19] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:19] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:19] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:19] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:24] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:24] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:24] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:24] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:29] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:29] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:29] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:29] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:34] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:34] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:34] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:34] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:39] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:39] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:39] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:39] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:44] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:44] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:44] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:44] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:49] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:49] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:49] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:49] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:54] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:54] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:54] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:54] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:59] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:59] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:59] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:59] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:14:59] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:14:59] INFO: File "config.json" verified OK.
+[2025-11-05 19:14:59] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:14:59] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:04] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:04] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:04] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:04] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:09] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:09] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:09] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:09] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:14] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:14] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:14] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:14] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:19] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:19] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:19] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:19] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:24] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:24] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:24] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:24] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:29] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:29] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:29] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:29] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:34] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:34] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:34] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:34] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:39] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:39] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:39] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:39] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:44] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:44] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:44] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:44] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:49] ALERT: Unknown file "bro.txt" detected.
+[2025-11-05 19:15:49] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:49] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:49] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:49] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=2.
+[2025-11-05 19:15:54] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:54] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:54] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:54] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:15:59] ALERT: Unknown file "hacked.js" detected.
+[2025-11-05 19:15:59] INFO: File "config.json" verified OK.
+[2025-11-05 19:15:59] WARNING: File "data.txt" integrity failed!
+[2025-11-05 19:15:59] INFO: Scan finished. OK=1, CHANGED=1, ALERTS=1.
+[2025-11-05 19:16:02] INFO: Watch stopped by user.

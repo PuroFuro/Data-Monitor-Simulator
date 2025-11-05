@@ -1,0 +1,5 @@
+{
+  "app_name": "SecureApp",
+  "version": "1.0.0",
+  "features": ["monitoring", "logging"]
+}
